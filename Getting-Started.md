@@ -1,7 +1,7 @@
 ## Prerequisites  
 
 * [Java 8+](https://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) 
-* [Java Development Kit](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 
+* [Java Development Kit](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (you should also have `javac` in your Environment Variables)
 
  
 
