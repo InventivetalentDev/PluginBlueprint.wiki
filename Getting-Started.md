@@ -1,3 +1,8 @@
+## Prerequisites  
+
+* [Java 8+](https://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html)
+* [Java Development Kit](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+
 When starting the **PluginBlueprint Editor**, you'll see the main menu with the options to Create a new project or open an existing one & a list of your recently opened projects (if there are any). 
 
 ## Creating a new Project
