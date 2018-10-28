@@ -1,5 +1,3 @@
-# Getting Started
-
 When starting the **PluginBlueprint Editor**, you'll see the main menu with the options to Create a new project or open an existing one & a list of your recently opened projects (if there are any). 
 
 ## Creating a new Project
