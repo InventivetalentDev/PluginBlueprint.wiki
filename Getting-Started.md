@@ -10,14 +10,14 @@ Otherwise, please click the *I don't have one* button and follow the instruction
 
 
 ## Editor Basics
-After creating your project, you are sent to the Blueprint canvas. 
+After creating your project, you are sent to the Blueprint canvas.  
 ![](https://yeleha.co/2CIgFTE)  
 
-To add a Node, you either *right-click* and browse the available classes manually, or you can simply **double-click** and empty section of the canvas and search for what you want to add. 
+To add a Node, you either *right-click* and browse the available classes manually, or you can simply **double-click** and empty section of the canvas and search for what you want to add.  
 ![](https://yeleha.co/2CHh3SB)  
 
-Once you added a Node, you can *right-click* on it to select which In/Outputs you want the node to have. 
+Once you added a Node, you can *right-click* on it to select which In/Outputs you want the node to have.  
 ![](https://yeleha.co/2CKArxW)  
 
-To continue the "chain" of your Blueprint, you can simply double click on an Output to create & link the appropriate Node.
+To continue the "chain" of your Blueprint, you can simply double click on an Output to create & link the appropriate Node.  
 ![](https://i.imgur.com/AiqLAAg.gif)
