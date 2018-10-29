@@ -1,6 +1,6 @@
 ## Prerequisites  
 
-* [Java 8+](https://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) 
+* [Java 7+](https://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) 
 * [Java Development Kit](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (you should also have `javac` in your Environment Variables) -> [**Instructions**](https://github.com/InventivetalentDev/PluginBlueprint/wiki/Installing-Java-Development-Kit-(JDK)-&-Setting-Environment-Variables)
 
  
