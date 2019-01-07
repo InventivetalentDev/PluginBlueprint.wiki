@@ -14,6 +14,10 @@ Logs the first argument of a command to the console. Requires the command to be 
 Sends `*break*` to the player when they break a block
 ![](https://i.imgur.com/gyYJ0lk.png)  
 
+# Schedulers
+![](https://yeleha.co/2AzNIHH)
+([bigger image](https://yeleha.co/2AzNIHH))
+
 
 # Generic Examples
 
