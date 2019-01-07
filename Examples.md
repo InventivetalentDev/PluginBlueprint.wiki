@@ -17,9 +17,9 @@ Sends `*break*` to the player when they break a block
 
 # Generic Examples
 
-## Spawn a HEART particle at 0,100,0
-![](https://yeleha.co/2SDPvm4)
-([bigger image](https://yeleha.co/2SDPvm4))  
+## Spawn a HEART particle at 100,100,100
+![](https://yeleha.co/2Azqr8Z)
+([bigger image](https://yeleha.co/2Azqr8Z))  
 
 
 ## Send Message with Player's name on join
