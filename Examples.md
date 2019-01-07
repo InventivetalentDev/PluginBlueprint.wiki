@@ -12,4 +12,15 @@ Logs the first argument of a command to the console. Requires the command to be 
 
 # Handling Events
 Sends `*break*` to the player when they break a block
-![](https://i.imgur.com/gyYJ0lk.png)
+![](https://i.imgur.com/gyYJ0lk.png)  
+
+
+# Generic Examples
+
+## Spawn a HEART particle at 0,100,0
+![](https://yeleha.co/2SDPvm4)
+([bigger image](https://yeleha.co/2SDPvm4))  
+
+
+## Send Message with Player's name on join
+![](https://yeleha.co/2ABO4gW)
