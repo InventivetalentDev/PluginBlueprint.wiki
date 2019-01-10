@@ -1,13 +1,15 @@
 # onLoad, onEnable, onDisable
 and `onCommand` & `onTabComplete` are special methods of the JavaPlugin class.  
 To utilize them, simply add a *JavaPlugin* node, enable the respective outputs and add the method nodes. They do not require a EXEC input connection and will be executed automatically.  
-![](https://yeleha.co/2QrAFNE)
+![](https://yeleha.co/2QrAFNE)  
+https://bukkit.gamepedia.com/Plugin_Tutorial#onEnable()_and_onDisable()
 
 
 # Handling Commands
 Logs the first argument of a command to the console. Requires the command to be configured in `Project > Edit Project Information`
 ![](https://i.imgur.com/uPgQKwb.jpg) 
 ([Bigger Image](https://i.imgur.com/uPgQKwb.jpg))  
+https://bukkit.gamepedia.com/Plugin_Tutorial#Commands
 
 
 # Handling Events
