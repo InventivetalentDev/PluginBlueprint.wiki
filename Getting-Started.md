@@ -12,7 +12,7 @@ When you click the **Create New Project** Button, you'll be asked to pick a dire
 
 Next, you have to give your Project a name. This name will also later be the name of your plugin. (You can change this later on)  
 
-Finally, you need to have a spigot.jar server executable somewhere on your computer. If you've worked with Spigot/Bukkit plugins before, you'll likely have that already and you can just click *Select*. 
+Finally, you need to have a spigot.jar server executable somewhere on your computer. If you've worked with Spigot/Bukkit plugins before, you'll likely have that already and you can just click *Select*. (If you're using Paper, make sure to use the patched.jar in the cache directory paperclip generates)
 Otherwise, please click the *I don't have one* button and follow the instructions there.  
 
 
